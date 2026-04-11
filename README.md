@@ -1,4 +1,4 @@
-# 🍅 TomatoDocAI – Détection de l’alternariose de la tomate
+## 🍅 TomatoDocAI – Détection de l’alternariose de la tomate
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-green.svg)](https://www.python.org/)
 
@@ -28,7 +28,9 @@ Application web Flask qui diagnostique automatiquement l’alternariose (early b
 
 | Résultat sain | Résultat malade |
 |---------------|----------------|
-| ![Saine](screenshots/prediction_saine.png) | ![Malade](screenshots/prediction_malade.png) |
+| ![Saine](screenshots/saine.png) | ![Malade](screenshots/malade.png) |
+
+
 
 ## 🔮 Perspectives d’amélioration
 
@@ -39,4 +41,6 @@ Application web Flask qui diagnostique automatiquement l’alternariose (early b
 - **Interface temps réel** : Ajouter un mode webcam pour diagnostiquer des plants en direct.
 - **Intégration drone** : Embarquer le modèle sur un drone pour scanner automatiquement de grandes parcelles.
 
-© 2024 TomatoDocAI – Projet réalisé en 2024
+
+
+© 2024 TomatoDocAI ( Projet réalisé en 2024 )
