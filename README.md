@@ -20,8 +20,6 @@ Application web Flask qui diagnostique automatiquement l’alternariose (early b
 
 ## 📸 Aperçu
 
-## 📸 Aperçu
-
 | Page d’accueil | Page about |
 |----------------|-------------|
 | ![Accueil](screenshots/home.png) | ![About](screenshots/about.png) |
